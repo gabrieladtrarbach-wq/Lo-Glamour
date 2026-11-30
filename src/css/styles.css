@@ -308,6 +308,10 @@ span {
     }
 
 }
+footer {
+    background-color: var(--color-primary-1);
+    color: var(--color-neutral-0);
+}
 
 @media (min-width: 1200px) {
     #about{
