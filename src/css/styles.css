@@ -221,6 +221,7 @@ span {
     }
 }
 
+
 #products {
     padding: 48px 8%;
     display: flex;
@@ -270,6 +271,7 @@ span {
 
 }
 
+>>>>>>> ae660a7009427e283e715d8a972e3191f25c1e73
 @media (min-width:768px) {
      #container {
         background-image: url('../css/imagem/background-desktop.png');
@@ -285,6 +287,24 @@ span {
         flex-wrap: wrap;
         gap:24px;
 
+        }
+    }
+
+    #products {
+        min-height: 100vh;
+        gap: 8rem;
+
+        .products-cards {
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 24px;
+
+            .product-card {
+                img{
+                    width: 250px;
+                }
+            }
         }
     }
 
